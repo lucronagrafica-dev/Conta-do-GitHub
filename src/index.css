@@ -291,3 +291,16 @@ section[id]{scroll-margin-top:100px}
  .hero-fullbleed .hero-art-showcase{display:none!important}
  .hero-fullbleed::before{background-image:linear-gradient(180deg,#222 0%,rgba(34,34,34,.96) 38%,rgba(34,34,34,.12) 78%),url('/hero-produtos-fotografia.webp')!important;background-size:100% 100%,auto 72%!important;background-position:center,bottom right!important}
 }
+
+
+/* Banner: fotografia real dos produtos, exibida como imagem e não como fundo */
+.hero-fullbleed{position:relative!important;overflow:hidden!important;background:#242424!important}
+.hero-fullbleed::before{content:""!important;position:absolute!important;inset:0!important;z-index:0!important;background:linear-gradient(90deg,#242424 0%,#242424 34%,rgba(36,36,36,.75) 52%,rgba(36,36,36,.15) 100%)!important}
+.hero-fullbleed .hero-inner{position:relative!important;z-index:1!important;display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)!important;align-items:center!important;gap:36px!important;min-height:650px!important;padding-top:55px!important;padding-bottom:75px!important}
+.hero-fullbleed .hero-art-showcase{display:block!important;width:100%!important;min-width:0!important;height:auto!important;min-height:0!important;background:none!important;overflow:visible!important}
+.hero-fullbleed .hero-art-showcase img{display:block!important;width:100%!important;height:auto!important;max-height:530px!important;object-fit:contain!important;object-position:center!important;border-radius:3px!important}
+@media(max-width:650px){
+ .hero-fullbleed .hero-inner{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:20px!important;min-height:0!important;padding-top:45px!important;padding-bottom:45px!important}
+ .hero-fullbleed .hero-art-showcase{display:block!important}
+ .hero-fullbleed .hero-art-showcase img{max-height:none!important;width:100%!important}
+}
