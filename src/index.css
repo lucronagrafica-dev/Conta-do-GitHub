@@ -236,7 +236,7 @@ section[id]{scroll-margin-top:100px}
   inset:0!important;
   background-image:
     linear-gradient(90deg,#222 0%,rgba(34,34,34,.98) 27%,rgba(34,34,34,.72) 43%,rgba(34,34,34,.08) 72%),
-    url('/hero-cenario-produtos.svg')!important;
+    url('/hero-produtos-fotografia.webp')!important;
   background-repeat:no-repeat!important;
   background-size:100% 100%,cover!important;
   background-position:center,right center!important;
@@ -261,7 +261,7 @@ section[id]{scroll-margin-top:100px}
  .hero::before{
   background-image:
    linear-gradient(180deg,#222 0%,rgba(34,34,34,.97) 34%,rgba(34,34,34,.25) 70%),
-   url('/hero-cenario-produtos.svg')!important;
+   url('/hero-produtos-fotografia.webp')!important;
   background-size:100% 100%,auto 72%!important;
   background-position:center,bottom right!important;
  }
@@ -278,7 +278,7 @@ section[id]{scroll-margin-top:100px}
 
 /* Ajuste final no repositório conectado: texto visível também no desktop */
 .hero-fullbleed{position:relative!important;min-height:650px!important;overflow:hidden!important;background:#222!important}
-.hero-fullbleed::before{content:""!important;position:absolute!important;z-index:0!important;inset:0!important;background-image:linear-gradient(90deg,#222 0%,rgba(34,34,34,.97) 28%,rgba(34,34,34,.45) 53%,rgba(34,34,34,.03) 100%),url('/hero-cenario-produtos.svg')!important;background-repeat:no-repeat!important;background-size:100% 100%,cover!important;background-position:center,right center!important}
+.hero-fullbleed::before{content:""!important;position:absolute!important;z-index:0!important;inset:0!important;background-image:linear-gradient(90deg,#222 0%,rgba(34,34,34,.97) 28%,rgba(34,34,34,.45) 53%,rgba(34,34,34,.03) 100%),url('/hero-produtos-fotografia.webp')!important;background-repeat:no-repeat!important;background-size:100% 100%,cover!important;background-position:center,right center!important}
 .hero-fullbleed .hero-mobile-layout{display:grid!important;position:relative!important;z-index:2!important;grid-template-columns:minmax(0,1fr) minmax(0,.85fr)!important;align-items:center!important;gap:30px!important;width:min(1450px,90%)!important;min-height:650px!important;padding:80px 0 120px!important}
 .hero-fullbleed .hero-copy{max-width:650px!important}
 .hero-fullbleed .hero-copy .section-kicker{color:#ff985f!important}
@@ -289,5 +289,5 @@ section[id]{scroll-margin-top:100px}
  .hero-fullbleed{min-height:780px!important}
  .hero-fullbleed .hero-mobile-layout{display:flex!important;flex-direction:column!important;align-items:stretch!important;justify-content:flex-start!important;min-height:780px!important;padding:48px 0 250px!important;gap:0!important}
  .hero-fullbleed .hero-art-showcase{display:none!important}
- .hero-fullbleed::before{background-image:linear-gradient(180deg,#222 0%,rgba(34,34,34,.96) 38%,rgba(34,34,34,.12) 78%),url('/hero-cenario-produtos.svg')!important;background-size:100% 100%,auto 72%!important;background-position:center,bottom right!important}
+ .hero-fullbleed::before{background-image:linear-gradient(180deg,#222 0%,rgba(34,34,34,.96) 38%,rgba(34,34,34,.12) 78%),url('/hero-produtos-fotografia.webp')!important;background-size:100% 100%,auto 72%!important;background-position:center,bottom right!important}
 }
